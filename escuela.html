@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="johana/johana.css">
+</head>
+<body>
+    <nav>
+        <a href="johana.html"><h1>Escuela Nueva Esperanza</h1></a>
+        
+        <div>
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+        </div>
+
+    </nav>
+        
+    <div class="algo">
+    <h2>Datos del Estudiante</h2>
+
+    <label>Nombre: </label>
+    <input type="text" id="nombre"><br><br>
+
+    <label>Apellido: </label>
+    <input type="text" id="apellido"><br><br>
+
+    <label>Salón: </label>
+    <input type="text" id="salon"><br><br>
+
+    <button onclick="enviarDatos()">Enviar</button>
+
+    <p id="resultado"></p>
+    </div>
+
+    <div class="mapa">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7242.282435427587!2d-107.38648830808987!3d24.82484381181004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86bcd9f9adfc35ed%3A0xf607c652380dcea1!2sCd%20Universitaria%2C%20Universitaria%2C%2080040%20Culiac%C3%A1n%20Rosales%2C%20Sin.!5e0!3m2!1ses-419!2smx!4v1765554371749!5m2!1ses-419!2smx" 
+        width="700" 
+        height="550" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+        </iframe>
+    </div>
+
+    <script>
+        function enviarDatos() {
+            let nombre = document.getElementById("nombre").value;
+            let apellido = document.getElementById("apellido").value;
+            let salon = document.getElementById("salon").value;
+
+            document.getElementById("resultado").innerHTML =
+                "Tu nombre es: " + nombre + "<br>" +
+                "Tu apellido es: " + apellido + "<br>" +
+                "Vas en el salón: " + salon;
+        }
+    </script>
+</body>
+</html>
